@@ -1,0 +1,1773 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/simulation/modelsim
+Eadder
+Z1 w1715394436
+Z2 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z5 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Adder.vhdl
+Z6 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Adder.vhdl
+l0
+L5
+V]6KYz]7je?PLdgV;XC6Z`1
+!s100 a64[[D40BWbIQIX6`;9SS2
+Z7 OV;C;10.5b;63
+31
+Z8 !s110 1715435382
+!i10b 1
+Z9 !s108 1715435382.000000
+Z10 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Adder.vhdl|
+Z11 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Adder.vhdl|
+!i113 1
+Z12 o-93 -work work
+Z13 tExplicit 1 CvgOpt 0
+Astruct
+R2
+R3
+R4
+DEx4 work 5 adder 0 22 ]6KYz]7je?PLdgV;XC6Z`1
+l21
+L13
+VHm3=b95e:C?P7Hc?3K?Uz2
+!s100 Lb=4_HZg1]jC>Z`TElhXc2
+R7
+31
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Ealu_multi
+R1
+Z14 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+Z15 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+R3
+R4
+R0
+Z16 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Alu_Multi.vhdl
+Z17 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Alu_Multi.vhdl
+l0
+L6
+VKHU2A3_4AQ:]a;zY60PoL3
+!s100 <bKfMo<F`WglJeT[4SScP2
+R7
+31
+Z18 !s110 1715435381
+!i10b 1
+Z19 !s108 1715435381.000000
+Z20 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Alu_Multi.vhdl|
+Z21 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Alu_Multi.vhdl|
+!i113 1
+R12
+R13
+Astruct
+R14
+R15
+R3
+R4
+DEx4 work 9 alu_multi 0 22 KHU2A3_4AQ:]a;zY60PoL3
+l238
+L19
+VC`alV]ISCahe;>0mP6a_K3
+!s100 KPGH=8[LZE1b<CU_mFMU22
+R7
+31
+R18
+!i10b 1
+R19
+R20
+R21
+!i113 1
+R12
+R13
+Eand_2
+Z22 w1715394438
+R3
+R4
+R0
+Z23 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Gates.vhdl
+Z24 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Gates.vhdl
+l0
+L57
+VW2QdRhzH^gh`1Z4bifmBf3
+!s100 <1nD4fLK5FZ?LMSb4GDe>3
+R7
+31
+Z25 !s110 1715435380
+!i10b 1
+Z26 !s108 1715435380.000000
+Z27 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Gates.vhdl|
+Z28 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Gates.vhdl|
+!i113 1
+R12
+R13
+Aequations
+R3
+R4
+DEx4 work 5 and_2 0 22 W2QdRhzH^gh`1Z4bifmBf3
+l62
+L61
+VnDT8d]LGAGAW:`<`mSSSg3
+!s100 HhM:H^IAkB>a2X9?`<@_k0
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Ec
+R1
+R2
+R3
+R4
+R0
+Z29 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/C.vhdl
+Z30 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/C.vhdl
+l0
+L4
+VWf;G?Oi2Nb<RozdRUfHXb0
+!s100 i<^lQHAhO7_WEV>?BzZMa1
+R7
+31
+R18
+!i10b 1
+R19
+Z31 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/C.vhdl|
+Z32 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/C.vhdl|
+!i113 1
+R12
+R13
+Abhv1
+R2
+R3
+R4
+DEx4 work 1 c 0 22 Wf;G?Oi2Nb<RozdRUfHXb0
+l13
+L10
+V8kXolOic=@hGcWc29DG[z0
+!s100 ?3=jA>L[R80AnIo9R]=BY1
+R7
+31
+R18
+!i10b 1
+R19
+R31
+R32
+!i113 1
+R12
+R13
+Ecomparator
+R1
+R2
+R3
+R4
+R0
+Z33 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/comparator.vhdl
+Z34 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/comparator.vhdl
+l0
+L5
+V@^O2kLQCTbRSXBON8SGKH2
+!s100 BT==o3lZodaIZ??PWd@[h2
+R7
+31
+R8
+!i10b 1
+R9
+Z35 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/comparator.vhdl|
+Z36 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/comparator.vhdl|
+!i113 1
+R12
+R13
+Abhv1
+R2
+R3
+R4
+DEx4 work 10 comparator 0 22 @^O2kLQCTbRSXBON8SGKH2
+l16
+L13
+V^QeNlLebJl7E<I8zgRYh22
+!s100 :[4h5SRKice78fSef3AL=3
+R7
+31
+R8
+!i10b 1
+R9
+R35
+R36
+!i113 1
+R12
+R13
+Ecomparator_4
+R1
+Z37 DPx4 work 5 gates 0 22 NcY4A7TbR^WLRT`2c:]N[1
+R2
+R3
+R4
+R0
+Z38 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/comparator_4.vhdl
+Z39 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/comparator_4.vhdl
+l0
+L6
+VB3O1DYDVWO??N2@DVW0XH3
+!s100 ?;2;n_<gaoBe5D^OTKA5o3
+R7
+31
+Z40 !s110 1715435383
+!i10b 1
+Z41 !s108 1715435383.000000
+Z42 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/comparator_4.vhdl|
+Z43 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/comparator_4.vhdl|
+!i113 1
+R12
+R13
+Abhv1
+R37
+R2
+R3
+R4
+DEx4 work 12 comparator_4 0 22 B3O1DYDVWO??N2@DVW0XH3
+l14
+L12
+V`G3=z[O8g1mQd5b^15Nd12
+!s100 G=NRIKDGiKkiI;_zhAkbS2
+R7
+31
+R40
+!i10b 1
+R41
+R42
+R43
+!i113 1
+R12
+R13
+Econtroller
+R1
+R2
+R3
+R4
+R0
+Z44 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/controller.vhdl
+Z45 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/controller.vhdl
+l0
+L5
+VlQ=S<?c_1O_=RiP0zmhB[0
+!s100 OZkl:Y2HcY7c_Wij>;6GR0
+R7
+31
+R18
+!i10b 1
+R19
+Z46 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/controller.vhdl|
+Z47 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/controller.vhdl|
+!i113 1
+R12
+R13
+Astruct
+R2
+R3
+R4
+DEx4 work 10 controller 0 22 lQ=S<?c_1O_=RiP0zmhB[0
+l37
+L9
+V=c>5>dF6g[aYEz_=4RQHT1
+!s100 jln=SeI?cXGc6heeNe0CL3
+R7
+31
+R18
+!i10b 1
+R19
+R46
+R47
+!i113 1
+R12
+R13
+Ecpu
+Z48 w1715435258
+R2
+R3
+R4
+R0
+Z49 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/CPU.vhdl
+Z50 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/CPU.vhdl
+l0
+L4
+V:N2GDQEPEA^W=90iC9od=3
+!s100 7GLfTKEXgOLPAdA4198hh2
+R7
+31
+R25
+!i10b 1
+R26
+Z51 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/CPU.vhdl|
+Z52 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/CPU.vhdl|
+!i113 1
+R12
+R13
+Abhv
+R2
+R3
+R4
+DEx4 work 3 cpu 0 22 :N2GDQEPEA^W=90iC9od=3
+l353
+L10
+VNe=7f<3a9;YWXfm2Z_=Rh1
+!s100 Tb9FEk6oDU>mbA@@I8j5W2
+R7
+31
+R25
+!i10b 1
+R26
+R51
+R52
+!i113 1
+R12
+R13
+Ed_ff
+R1
+R37
+R2
+R3
+R4
+R0
+Z53 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/d_ff.vhdl
+Z54 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/d_ff.vhdl
+l0
+L6
+VzQn=mTc280V<neV4OY>Oa3
+!s100 eafbOGa7QLAj7Xhd6lFf03
+R7
+31
+R40
+!i10b 1
+R41
+Z55 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/d_ff.vhdl|
+Z56 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/d_ff.vhdl|
+!i113 1
+R12
+R13
+Abhv
+R37
+R2
+R3
+R4
+DEx4 work 4 d_ff 0 22 zQn=mTc280V<neV4OY>Oa3
+l26
+L11
+Vi_n8gNBT29jE17KnjT>I`3
+!s100 C1W5i@fAmi_;OEmnjEM7W0
+R7
+31
+R40
+!i10b 1
+R41
+R55
+R56
+!i113 1
+R12
+R13
+Edata_memory
+R22
+Z57 DPx4 work 7 mat_pak 0 22 6P:Sl2R<BlGY4GDe1FlMG3
+R2
+R3
+R4
+R0
+Z58 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/data_memory.vhdl
+Z59 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/data_memory.vhdl
+l0
+L8
+VfbOZIEb<`7?@Q0>O7=a2^1
+!s100 [`z2BSBI`?L4nZ=2GmzjB0
+R7
+31
+R40
+!i10b 1
+R41
+Z60 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/data_memory.vhdl|
+Z61 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/data_memory.vhdl|
+!i113 1
+R12
+R13
+Aarch
+R57
+R2
+R3
+R4
+DEx4 work 11 data_memory 0 22 fbOZIEb<`7?@Q0>O7=a2^1
+l26
+L19
+VWNZAZJF<am3Tf>[LkTWYU0
+!s100 FeR8NBGCeOd`e6]mMjgU80
+R7
+31
+R40
+!i10b 1
+R41
+R60
+R61
+!i113 1
+R12
+R13
+Edecoder
+R22
+R2
+R3
+R4
+R0
+Z62 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/decoder.vhdl
+Z63 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/decoder.vhdl
+l0
+L4
+V_WA4VPa7NiA?6<_@X4k^`0
+!s100 MG8?[?5>QbUZ0=olg[bYE2
+R7
+31
+R18
+!i10b 1
+R19
+Z64 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/decoder.vhdl|
+Z65 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/decoder.vhdl|
+!i113 1
+R12
+R13
+Abhv2
+R2
+R3
+R4
+DEx4 work 7 decoder 0 22 _WA4VPa7NiA?6<_@X4k^`0
+l20
+L18
+VcPho[RJGj0LFfD1FAic]<1
+!s100 jz6]X0jgN:B[Mn=CY6TFe3
+R7
+31
+R18
+!i10b 1
+R19
+R64
+R65
+!i113 1
+R12
+R13
+Edemux8
+R22
+R2
+R3
+R4
+R0
+Z66 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/demux8.vhdl
+Z67 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/demux8.vhdl
+l0
+L5
+VmD7c1n5jcK6323hcdC]Y;1
+!s100 o=XNASHVkKjaj<b2JLemh0
+R7
+31
+Z68 !s110 1715435379
+!i10b 1
+Z69 !s108 1715435379.000000
+Z70 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/demux8.vhdl|
+Z71 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/demux8.vhdl|
+!i113 1
+R12
+R13
+Aarch
+R2
+R3
+R4
+DEx4 work 6 demux8 0 22 mD7c1n5jcK6323hcdC]Y;1
+l11
+L10
+VXLCIo_MSEWJmC=Hf4Ke2g0
+!s100 ENH>BN?METZERAl<;6zlG3
+R7
+31
+R68
+!i10b 1
+R69
+R70
+R71
+!i113 1
+R12
+R13
+Pgates
+R3
+R4
+R22
+R0
+R23
+R24
+l0
+L7
+VNcY4A7TbR^WLRT`2c:]N[1
+!s100 Dc>f1MeC:9iI_HnNzJ;KT1
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Ehalf_adder
+R22
+R3
+R4
+R0
+R23
+R24
+l0
+L124
+VIZiX8mi96cJ??CnPO^U<C3
+!s100 U;nQkfQTnI7V?fejYIM<g2
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Aequations
+R3
+R4
+DEx4 work 10 half_adder 0 22 IZiX8mi96cJ??CnPO^U<C3
+l129
+L128
+VCD;QIVbkQ<kd@U[I6UILl1
+!s100 E9g6H`e<YSE@nSQ7XJJ0D0
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Ehazard1
+Z72 w1715428740
+R2
+R3
+R4
+R0
+Z73 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard1.vhdl
+Z74 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard1.vhdl
+l0
+L5
+V;N<oAjKdLJzG_b:^_eD`?3
+!s100 QjgZHz5e:UMMfMMNg;m1S2
+R7
+31
+R8
+!i10b 1
+R9
+Z75 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard1.vhdl|
+Z76 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard1.vhdl|
+!i113 1
+R12
+R13
+Abhv1
+R2
+R3
+R4
+DEx4 work 7 hazard1 0 22 ;N<oAjKdLJzG_b:^_eD`?3
+l16
+L14
+V9>hP3@R308emzF1A<e<OK1
+!s100 n7^VPAI@Cd:KcZNUJJL0@1
+R7
+31
+R8
+!i10b 1
+R9
+R75
+R76
+!i113 1
+R12
+R13
+Ehazard2
+R72
+R2
+R3
+R4
+R0
+Z77 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard2.vhdl
+Z78 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard2.vhdl
+l0
+L5
+V]gH15ZY2_3KINW[`oCb`z1
+!s100 T4ZXWPKE73m9J=H<=l06C0
+R7
+31
+R8
+!i10b 1
+R9
+Z79 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard2.vhdl|
+Z80 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard2.vhdl|
+!i113 1
+R12
+R13
+Abhv1
+R2
+R3
+R4
+DEx4 work 7 hazard2 0 22 ]gH15ZY2_3KINW[`oCb`z1
+l16
+L14
+Vj71Od>Y:bUTdIjad?7dFF0
+!s100 T<^9OS:MZHYCV08LLTJ>61
+R7
+31
+R8
+!i10b 1
+R9
+R79
+R80
+!i113 1
+R12
+R13
+Ehazard3_lw
+R22
+R2
+R3
+R4
+R0
+Z81 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard3_lw.vhdl
+Z82 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard3_lw.vhdl
+l0
+L5
+VY0QBdb@m4RceO7oSfYGjz3
+!s100 ccf`En3_8Z`dU7Y_e<zTL2
+R7
+31
+R40
+!i10b 1
+R9
+Z83 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard3_lw.vhdl|
+Z84 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/hazard3_lw.vhdl|
+!i113 1
+R12
+R13
+Abhv1
+R2
+R3
+R4
+DEx4 work 10 hazard3_lw 0 22 Y0QBdb@m4RceO7oSfYGjz3
+l14
+L12
+VaoaMQ^GgkzCW19>n^JCCX1
+!s100 NnLL^U>mh7?_L?k[cO9k@1
+R7
+31
+R40
+!i10b 1
+R9
+R83
+R84
+!i113 1
+R12
+R13
+Eins_memory
+Z85 w1715434675
+R57
+R2
+R3
+R4
+R0
+Z86 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/ins_memory.vhdl
+Z87 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/ins_memory.vhdl
+l0
+L8
+VMZ9G9g`ceR6APOzcYN[@K3
+!s100 ocH_W>mWMDEA@?[S_eRUm1
+R7
+31
+R40
+!i10b 1
+R41
+Z88 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/ins_memory.vhdl|
+Z89 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/ins_memory.vhdl|
+!i113 1
+R12
+R13
+Aarch
+R57
+R2
+R3
+R4
+DEx4 work 10 ins_memory 0 22 MZ9G9g`ceR6APOzcYN[@K3
+l26
+L19
+V]e;0G<jS^WV_Y85Xa?A9a2
+!s100 Ciz<@^M^Sz5PUH=A]Z[_z1
+R7
+31
+R40
+!i10b 1
+R41
+R88
+R89
+!i113 1
+R12
+R13
+Einverter
+R22
+R3
+R4
+R0
+R23
+R24
+l0
+L45
+V^STYmNzH_F58ZVT>FF?cU2
+!s100 S3joTbdXW90XOjU4i1V^60
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Aequations
+R3
+R4
+DEx4 work 8 inverter 0 22 ^STYmNzH_F58ZVT>FF?cU2
+l50
+L49
+VY38KWB:XEkc0^3YzW57dj2
+!s100 YS6CiXJRJ@EE5??nNB03h1
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Ejk_ff
+R22
+R2
+R3
+R4
+R0
+Z90 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/jk_ff.vhdl
+Z91 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/jk_ff.vhdl
+l0
+L5
+VVgc[m61cS<R_>@Q?<PaS41
+!s100 _SZaS:kHEFR]8EAA>YgIL3
+R7
+31
+R68
+!i10b 1
+R69
+Z92 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/jk_ff.vhdl|
+Z93 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/jk_ff.vhdl|
+!i113 1
+R12
+R13
+Abhv
+R2
+R3
+R4
+DEx4 work 5 jk_ff 0 22 Vgc[m61cS<R_>@Q?<PaS41
+l14
+L10
+Vih0e4;1OigJ?U92D9NH321
+!s100 3L7[mSVee]R?BX_^=`?lK2
+R7
+31
+R68
+!i10b 1
+R69
+R92
+R93
+!i113 1
+R12
+R13
+Pmat_pak
+R2
+R3
+R4
+R22
+R0
+8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mat_pak.vhdl
+FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mat_pak.vhdl
+l0
+L5
+V6P:Sl2R<BlGY4GDe1FlMG3
+!s100 :CUBnC?fV5FdCP70Xhfdi3
+R7
+31
+R18
+!i10b 1
+R19
+!s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mat_pak.vhdl|
+!s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mat_pak.vhdl|
+!i113 1
+R12
+R13
+Emux8to1
+R22
+R2
+R3
+R4
+R0
+Z94 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux8to1.vhdl
+Z95 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux8to1.vhdl
+l0
+L5
+Vc__`IL:]B]lDH7XE=YC7j2
+!s100 158VZ>VSUz?e2DNNBE65M2
+R7
+31
+R68
+!i10b 1
+R69
+Z96 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux8to1.vhdl|
+Z97 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux8to1.vhdl|
+!i113 1
+R12
+R13
+Aarch
+R2
+R3
+R4
+DEx4 work 7 mux8to1 0 22 c__`IL:]B]lDH7XE=YC7j2
+l14
+L13
+VHL_kdjBd40YSlV<:d40<53
+!s100 7`8bXZ?_iD@oQV>>LgTgj0
+R7
+31
+R68
+!i10b 1
+R69
+R96
+R97
+!i113 1
+R12
+R13
+Emux_2x1_16_bit
+R22
+R2
+R3
+R4
+R0
+Z98 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_2x1_16_bit.vhdl
+Z99 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_2x1_16_bit.vhdl
+l0
+L5
+VkbA<<VB75PH<cdc4RV`5Y3
+!s100 SIQK35[_;]2>bgcA[mnY60
+R7
+31
+R68
+!i10b 1
+R69
+Z100 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_2x1_16_bit.vhdl|
+Z101 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_2x1_16_bit.vhdl|
+!i113 1
+R12
+R13
+Astruct
+R2
+R3
+R4
+DEx4 work 14 mux_2x1_16_bit 0 22 kbA<<VB75PH<cdc4RV`5Y3
+l11
+L9
+VdO3WI50cH2bLJNg7A19S61
+!s100 ]]`0QE:DlzLhBInn0oQGQ0
+R7
+31
+R68
+!i10b 1
+R69
+R100
+R101
+!i113 1
+R12
+R13
+Emux_2x1_2_bit
+R22
+R2
+R3
+R4
+R0
+Z102 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_2x1_2_bit.vhdl
+Z103 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_2x1_2_bit.vhdl
+l0
+L5
+VB[@A=G4E7^9AKYSG^ozTF0
+!s100 BzNnKX<0zS4MUX1a[S8M`0
+R7
+31
+R68
+!i10b 1
+R69
+Z104 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_2x1_2_bit.vhdl|
+Z105 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_2x1_2_bit.vhdl|
+!i113 1
+R12
+R13
+Astruct
+R2
+R3
+R4
+DEx4 work 13 mux_2x1_2_bit 0 22 B[@A=G4E7^9AKYSG^ozTF0
+l11
+L9
+VYRaITHF?dff5X?zR4mIFd0
+!s100 akeQ`M5NiKRhAn=N[7Hkf1
+R7
+31
+R68
+!i10b 1
+R69
+R104
+R105
+!i113 1
+R12
+R13
+Emux_4x1_16_bit
+R22
+R2
+R3
+R4
+R0
+Z106 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_16_bit.vhd
+Z107 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_16_bit.vhd
+l0
+L5
+Ve5GoSbNMI[FkNQ9iGm8[X1
+!s100 2]ShZVj@240XH7850mRW@0
+R7
+31
+R68
+!i10b 1
+R69
+Z108 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_16_bit.vhd|
+Z109 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_16_bit.vhd|
+!i113 1
+R12
+R13
+Astruct
+R2
+R3
+R4
+DEx4 work 14 mux_4x1_16_bit 0 22 e5GoSbNMI[FkNQ9iGm8[X1
+l11
+L9
+VL46E_j?V^[Jih1zF<]LLa3
+!s100 1efU<]Jok5SCP[_W[hfhc0
+R7
+31
+R68
+!i10b 1
+R69
+R108
+R109
+!i113 1
+R12
+R13
+Emux_4x1_1_bit
+R22
+R2
+R3
+R4
+R0
+Z110 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_1_bit.vhdl
+Z111 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_1_bit.vhdl
+l0
+L5
+VJU:X8Y4Vea36n_E_DI;T[0
+!s100 4OUBEWKYfER7S[0>0L4S91
+R7
+31
+R40
+!i10b 1
+R41
+Z112 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_1_bit.vhdl|
+Z113 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_1_bit.vhdl|
+!i113 1
+R12
+R13
+Astruct
+R2
+R3
+R4
+DEx4 work 13 mux_4x1_1_bit 0 22 JU:X8Y4Vea36n_E_DI;T[0
+l11
+L9
+VzCBE<7=3Rf`g`;f_4fK:U2
+!s100 ?hUlDkF:H`_gk5jo_Rj<53
+R7
+31
+R40
+!i10b 1
+R41
+R112
+R113
+!i113 1
+R12
+R13
+Emux_4x1_3_bit
+R22
+R2
+R3
+R4
+R0
+Z114 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_3_bit.vhdl
+Z115 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_3_bit.vhdl
+l0
+L5
+VcCZfYY9a0M]PVWm0IlY<C1
+!s100 Ba7gBVAhd=_9GA:[V`B@A3
+R7
+31
+R40
+!i10b 1
+R41
+Z116 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_3_bit.vhdl|
+Z117 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/mux_4x1_3_bit.vhdl|
+!i113 1
+R12
+R13
+Astruct
+R2
+R3
+R4
+DEx4 work 13 mux_4x1_3_bit 0 22 cCZfYY9a0M]PVWm0IlY<C1
+l11
+L9
+Vkh4Q;SQK@jBRnNb@;PA]=2
+!s100 FkONmz^=Qg7ei>o05MLoc3
+R7
+31
+R40
+!i10b 1
+R41
+R116
+R117
+!i113 1
+R12
+R13
+Enand_2
+R22
+R3
+R4
+R0
+R23
+R24
+l0
+L68
+V7Q=aZ>7Mzize[[IfQRQ;`2
+!s100 bRA[c>EJKJWNgCR8ghUC72
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Aequations
+R3
+R4
+DEx4 work 6 nand_2 0 22 7Q=aZ>7Mzize[[IfQRQ;`2
+l73
+L72
+V?4CWin9:[TT0?g`jLS0E12
+!s100 I_RPhB=oe82f_Rij[[8JF2
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Enor_2
+R22
+R3
+R4
+R0
+R23
+R24
+l0
+L90
+V3?]TGiHba`>]BD;kULm?^3
+!s100 edYUJ4gTm_U:i]N@4Q=Gg3
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Aequations
+R3
+R4
+DEx4 work 5 nor_2 0 22 3?]TGiHba`>]BD;kULm?^3
+l95
+L94
+VNFd;eVo`>0To8@;Oh4diC1
+!s100 ESBi5;Q?X6mLo`Q3JWZ4Q0
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Eor_2
+R22
+R3
+R4
+R0
+R23
+R24
+l0
+L79
+V>IC]i[S3fUX<m=i^H@9eA0
+!s100 Be23a45mg=gMiVXM<6Peg0
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Aequations
+R3
+R4
+DEx4 work 4 or_2 0 22 >IC]i[S3fUX<m=i^H@9eA0
+l84
+L83
+VATF[^b3mj8cbo9?98=TRF0
+!s100 8JcIMFHmJzkaC?5jW]DnS3
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Epr1
+R22
+R2
+R3
+R4
+R0
+Z118 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR1.vhdl
+Z119 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR1.vhdl
+l0
+L4
+V3zTS[Z>TkOa8B2i`cP;]H1
+!s100 LWhiGd3`HVaSdZMLCjhi02
+R7
+31
+R25
+!i10b 1
+R26
+Z120 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR1.vhdl|
+Z121 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR1.vhdl|
+!i113 1
+R12
+R13
+Abhv1
+R2
+R3
+R4
+DEx4 work 3 pr1 0 22 3zTS[Z>TkOa8B2i`cP;]H1
+l14
+L11
+VTaoS0O<gle[NZQmzZ<9Hk3
+!s100 gcfGUA5l9;gGcPROO395f2
+R7
+31
+R25
+!i10b 1
+R26
+R120
+R121
+!i113 1
+R12
+R13
+Epr2
+R22
+R2
+R3
+R4
+R0
+Z122 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR2.vhdl
+Z123 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR2.vhdl
+l0
+L4
+VA>6l]6^kR`S3WfO22Db[V2
+!s100 oTbL`PbjGTdVh:idAXB9V2
+R7
+31
+R25
+!i10b 1
+R26
+Z124 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR2.vhdl|
+Z125 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR2.vhdl|
+!i113 1
+R12
+R13
+Abhv2
+R2
+R3
+R4
+DEx4 work 3 pr2 0 22 A>6l]6^kR`S3WfO22Db[V2
+l45
+L37
+VD:S=MBhm9?=O3]F:@28OU3
+!s100 L6VU@gT3[3IQ0d7K?f9bk2
+R7
+31
+R25
+!i10b 1
+R26
+R124
+R125
+!i113 1
+R12
+R13
+Epr3
+R22
+R2
+R3
+R4
+R0
+Z126 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR3.vhdl
+Z127 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR3.vhdl
+l0
+L4
+VA4PmTVeUKW]7ekW3Yk::H1
+!s100 [[99YQ?m`<ggWaYfo]?=I3
+R7
+31
+R25
+!i10b 1
+R26
+Z128 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR3.vhdl|
+Z129 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR3.vhdl|
+!i113 1
+R12
+R13
+Abhv3
+R2
+R3
+R4
+DEx4 work 3 pr3 0 22 A4PmTVeUKW]7ekW3Yk::H1
+l49
+L41
+Vdc19anNLIlWSOfFSSe]?B0
+!s100 NG_W_BEFMkMl0<b3iAA5M0
+R7
+31
+R25
+!i10b 1
+R26
+R128
+R129
+!i113 1
+R12
+R13
+Epr4
+R22
+R2
+R3
+R4
+R0
+Z130 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR4.vhdl
+Z131 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR4.vhdl
+l0
+L4
+Vf=<EX6><TK:hWa_Ec=Gk00
+!s100 c>P[C9k6zCD]FKKiZPUS90
+R7
+31
+R18
+!i10b 1
+R26
+Z132 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR4.vhdl|
+Z133 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR4.vhdl|
+!i113 1
+R12
+R13
+Abhv4
+R2
+R3
+R4
+DEx4 work 3 pr4 0 22 f=<EX6><TK:hWa_Ec=Gk00
+l53
+L44
+VW?zKY1PjhNY[zPm5Xo_Z02
+!s100 hFRa:H<T1fnn?`RIgTaFn1
+R7
+31
+R18
+!i10b 1
+R26
+R132
+R133
+!i113 1
+R12
+R13
+Epr5
+R22
+R2
+R3
+R4
+R0
+Z134 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR5.vhdl
+Z135 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR5.vhdl
+l0
+L4
+VMQ3HK0AVl_P?a[YUA2L512
+!s100 DiVa_R7^;;h@=M2jZ[U[I3
+R7
+31
+R18
+!i10b 1
+R19
+Z136 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR5.vhdl|
+Z137 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/PR5.vhdl|
+!i113 1
+R12
+R13
+Abhv5
+R2
+R3
+R4
+DEx4 work 3 pr5 0 22 MQ3HK0AVl_P?a[YUA2L512
+l55
+L46
+VdI_Xm2EhEhHL:;BLazTWf3
+!s100 DJ_0ZQVf7c5[>ziYOIckT2
+R7
+31
+R18
+!i10b 1
+R19
+R136
+R137
+!i113 1
+R12
+R13
+Ereg_f
+R22
+R37
+R2
+R3
+R4
+R0
+Z138 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/reg_f.vhdl
+Z139 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/reg_f.vhdl
+l0
+L6
+VaJ1hMHKaL;VA[AAAmd^d81
+!s100 _<XK6hOXaLW?J^?e@ZDF13
+R7
+31
+R40
+!i10b 1
+R41
+Z140 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/reg_f.vhdl|
+Z141 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/reg_f.vhdl|
+!i113 1
+R12
+R13
+Abhv
+R37
+R2
+R3
+R4
+DEx4 work 5 reg_f 0 22 aJ1hMHKaL;VA[AAAmd^d81
+l45
+L18
+V7E_3CSc^_oFYjA]NW4a2Y1
+!s100 mHWBd42BPcQRI8=@4DH271
+R7
+31
+R40
+!i10b 1
+R41
+R140
+R141
+!i113 1
+R12
+R13
+Eregister16bit
+R22
+R37
+R2
+R3
+R4
+R0
+Z142 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Register16bit.vhdl
+Z143 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Register16bit.vhdl
+l0
+L6
+V0SPa01[44K:MU<fiEcAMF0
+!s100 bT3O;NnO;bQ@UZkn9V]3o1
+R7
+31
+R40
+!i10b 1
+R41
+Z144 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Register16bit.vhdl|
+Z145 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Register16bit.vhdl|
+!i113 1
+R12
+R13
+Abhv
+R37
+R2
+R3
+R4
+DEx4 work 13 register16bit 0 22 0SPa01[44K:MU<fiEcAMF0
+l26
+L12
+V@g4J_<Q7F8a5a?hlL8HQz1
+!s100 mWJF]EcNTABQA^YU?6<;A2
+R7
+31
+R40
+!i10b 1
+R41
+R144
+R145
+!i113 1
+R12
+R13
+Ese6
+R22
+R2
+R3
+R4
+R0
+Z146 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/SE6.vhdl
+Z147 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/SE6.vhdl
+l0
+L5
+VDcnd4^1b5_HG64?F`;1W;2
+!s100 o5dgFNWD<UbSHPkQ<h9RE3
+R7
+31
+R25
+!i10b 1
+R26
+Z148 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/SE6.vhdl|
+Z149 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/SE6.vhdl|
+!i113 1
+R12
+R13
+Aarch
+R2
+R3
+R4
+DEx4 work 3 se6 0 22 Dcnd4^1b5_HG64?F`;1W;2
+l12
+L10
+VG>[h0bn3lSbdbbR9YF?7Q3
+!s100 ;Vb1n]<?^Kh]QabG>UAol0
+R7
+31
+R25
+!i10b 1
+R26
+R148
+R149
+!i113 1
+R12
+R13
+Ese9
+R22
+R2
+R3
+R4
+R0
+Z150 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/SE9.vhdl
+Z151 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/SE9.vhdl
+l0
+L5
+VTca;@jhZQzN1<6za7cmlB3
+!s100 S3;>0I@VX0742AMZgVVnE3
+R7
+31
+R68
+!i10b 1
+R69
+Z152 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/SE9.vhdl|
+Z153 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/SE9.vhdl|
+!i113 1
+R12
+R13
+Aarch
+R2
+R3
+R4
+DEx4 work 3 se9 0 22 Tca;@jhZQzN1<6za7cmlB3
+l12
+L10
+V[SmeKMaNY?^]H?jhH?0@@0
+!s100 d_Z4dK_7[bVC]]z>cMS9R3
+R7
+31
+R68
+!i10b 1
+R69
+R152
+R153
+!i113 1
+R12
+R13
+Etestbench
+Z154 w1715427228
+R2
+R3
+R4
+R0
+Z155 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Testbench.vhdl
+Z156 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Testbench.vhdl
+l0
+L6
+VfX;e]dTR@3<S30h]UBVXW0
+!s100 ^n79jafH`19jADaGnEKC>0
+R7
+31
+Z157 !s110 1715435384
+!i10b 1
+Z158 !s108 1715435384.000000
+Z159 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Testbench.vhdl|
+Z160 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Testbench.vhdl|
+!i113 1
+R12
+R13
+Atb_behavior
+R2
+R3
+R4
+DEx4 work 9 testbench 0 22 fX;e]dTR@3<S30h]UBVXW0
+l19
+L9
+VKhQJ>@_8^^Z:RJPMSXP=:2
+!s100 `oEDH`cdHEkZ3m?IPAWlh3
+R7
+31
+R157
+!i10b 1
+R158
+R159
+R160
+!i113 1
+R12
+R13
+Ex2_shifter
+R22
+R2
+R3
+R4
+R0
+Z161 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/x2_shifter.vhdl
+Z162 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/x2_shifter.vhdl
+l0
+L5
+V^NEWFMa3@m2@LOYPKcGA>3
+!s100 W^:P9FF[l_R]G]VZP>d:l0
+R7
+31
+R68
+!i10b 1
+R69
+Z163 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/x2_shifter.vhdl|
+Z164 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/x2_shifter.vhdl|
+!i113 1
+R12
+R13
+Astruct
+R2
+R3
+R4
+DEx4 work 10 x2_shifter 0 22 ^NEWFMa3@m2@LOYPKcGA>3
+l10
+L9
+V`3jSRcH=k9U9Z4:E0eZ3U3
+!s100 ;B7o_0Qz=R;3C8lBkXHf]0
+R7
+31
+R68
+!i10b 1
+R69
+R163
+R164
+!i113 1
+R12
+R13
+Exnor_2
+R22
+R3
+R4
+R0
+R23
+R24
+l0
+L113
+VYmZa`=[Sj]6Zh9_O7]F;L0
+!s100 SMA^OIVGhoiKW^3FaJ8oW3
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Aequations
+R3
+R4
+DEx4 work 6 xnor_2 0 22 YmZa`=[Sj]6Zh9_O7]F;L0
+l118
+L117
+VAJO?a^^jGBIX`G]K^jl@P2
+!s100 =aKk4IJ>H;6]KzcaGm^Mn0
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Exor_2
+R22
+R3
+R4
+R0
+R23
+R24
+l0
+L102
+VDUd5fH`?6?dZ[>AnHc54;2
+!s100 h::V4HH0c4?lKoYnW6M?E3
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Aequations
+R3
+R4
+DEx4 work 5 xor_2 0 22 DUd5fH`?6?dZ[>AnHc54;2
+l107
+L106
+VT`Lnd3[S1KOT?Q^d?zomG2
+!s100 85OK8@mo8d3=fmz<5BnRf2
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R12
+R13
+Ez
+R22
+R2
+R3
+R4
+R0
+Z165 8C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Z.vhdl
+Z166 FC:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Z.vhdl
+l0
+L4
+V@cRN;OzVb4SYP87[^^Oz^1
+!s100 3z]n_=;_TLeHjkj:ZMo]P2
+R7
+31
+R18
+!i10b 1
+R19
+Z167 !s90 -reportprogress|300|-93|-work|work|C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Z.vhdl|
+Z168 !s107 C:/Users/berse/OneDrive/Desktop/CPU RISC PIPELINE/Z.vhdl|
+!i113 1
+R12
+R13
+Abhv1
+R2
+R3
+R4
+DEx4 work 1 z 0 22 @cRN;OzVb4SYP87[^^Oz^1
+l13
+L10
+VcMHN;o[]P]z[zBnL?RVzX0
+!s100 d[E_FhbA@P;ejR;3`ba[d3
+R7
+31
+R18
+!i10b 1
+R19
+R167
+R168
+!i113 1
+R12
+R13

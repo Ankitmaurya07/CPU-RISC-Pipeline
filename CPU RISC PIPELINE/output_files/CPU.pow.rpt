@@ -1,0 +1,609 @@
+Power Analyzer report for CPU
+Sat May 11 19:19:15 2024
+Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Parallel Compilation
+  3. Power Analyzer Summary
+  4. Power Analyzer Settings
+  5. Indeterminate Toggle Rates
+  6. Operating Conditions Used
+  7. Thermal Power Dissipation by Block
+  8. Thermal Power Dissipation by Block Type
+  9. Thermal Power Dissipation by Hierarchy
+ 10. Core Dynamic Thermal Power Dissipation by Clock Domain
+ 11. Current Drawn from Voltage Supplies Summary
+ 12. VCCIO Supply Current Drawn by I/O Bank
+ 13. VCCIO Supply Current Drawn by Voltage
+ 14. Confidence Metric Details
+ 15. Signal Activities
+ 16. Power Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 8           ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.76        ;
+; Maximum used               ; 4           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processors 2-4         ;  25.2%      ;
++----------------------------+-------------+
+
+
++-------------------------------------------------------------------------------------------+
+; Power Analyzer Summary                                                                    ;
++----------------------------------------+--------------------------------------------------+
+; Power Analyzer Status                  ; Successful - Sat May 11 19:19:15 2024            ;
+; Quartus Prime Version                  ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition      ;
+; Revision Name                          ; CPU                                              ;
+; Top-level Entity Name                  ; CPU                                              ;
+; Family                                 ; MAX 10                                           ;
+; Device                                 ; 10M25SAE144C8G                                   ;
+; Power Models                           ; Final                                            ;
+; Total Thermal Power Dissipation        ; 229.87 mW                                        ;
+; Core Dynamic Thermal Power Dissipation ; 0.00 mW                                          ;
+; Core Static Thermal Power Dissipation  ; 223.00 mW                                        ;
+; I/O Thermal Power Dissipation          ; 6.87 mW                                          ;
+; Power Estimation Confidence            ; Low: user provided insufficient toggle rate data ;
++----------------------------------------+--------------------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Power Analyzer Settings                                                                                                  ;
++------------------------------------------------------------------+---------------------------------------+---------------+
+; Option                                                           ; Setting                               ; Default Value ;
++------------------------------------------------------------------+---------------------------------------+---------------+
+; Use smart compilation                                            ; Off                                   ; Off           ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                                    ; On            ;
+; Enable compact report table                                      ; Off                                   ; Off           ;
+; Default Power Input I/O Toggle Rate                              ; 12.5%                                 ; 12.5%         ;
+; Preset Cooling Solution                                          ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW ;               ;
+; Board thermal model                                              ; None (CONSERVATIVE)                   ;               ;
+; Default Power Toggle Rate                                        ; 12.5%                                 ; 12.5%         ;
+; Use vectorless estimation                                        ; On                                    ; On            ;
+; Use Input Files                                                  ; Off                                   ; Off           ;
+; Filter Glitches in VCD File Reader                               ; On                                    ; On            ;
+; Power Analyzer Report Signal Activity                            ; Off                                   ; Off           ;
+; Power Analyzer Report Power Dissipation                          ; Off                                   ; Off           ;
+; Device Power Characteristics                                     ; TYPICAL                               ; TYPICAL       ;
+; Automatically Compute Junction Temperature                       ; On                                    ; On            ;
+; Specified Junction Temperature                                   ; 25                                    ; 25            ;
+; Ambient Temperature                                              ; 25                                    ; 25            ;
+; Use Custom Cooling Solution                                      ; Off                                   ; Off           ;
+; Board Temperature                                                ; 25                                    ; 25            ;
++------------------------------------------------------------------+---------------------------------------+---------------+
+
+
++--------------------------------------------------------------------+
+; Indeterminate Toggle Rates                                         ;
++--------------------------------------+-----------------------------+
+; Node                                 ; Reason                      ;
++--------------------------------------+-----------------------------+
+; Clk                                  ; No valid clock domain found ;
+; Reset                                ; No valid clock domain found ;
+; reg_f:i6|mux8to1:mux1|Y[15]~8clkctrl ; No valid clock domain found ;
+; data_memory:i16|LessThan0~3clkctrl   ; No valid clock domain found ;
+; Alu_Multi:i14|func_op[17]~12clkctrl  ; No valid clock domain found ;
+; Clk~inputclkctrl                     ; No valid clock domain found ;
+; ins_memory:i1|LessThan0~3clkctrl     ; No valid clock domain found ;
+; reg_f:i6|mux8to1:mux2|Y[15]~8clkctrl ; No valid clock domain found ;
++--------------------------------------+-----------------------------+
+
+
++-------------------------------------------------------------------------+
+; Operating Conditions Used                                               ;
++---------------------------------------------+---------------------------+
+; Setting                                     ; Value                     ;
++---------------------------------------------+---------------------------+
+; Device power characteristics                ; Typical                   ;
+;                                             ;                           ;
+; Voltages                                    ;                           ;
+;     VCCA                                    ; 3.00 V                    ;
+;     VCC_ONE                                 ; 3.00 V                    ;
+;     2.5 V I/O Standard                      ; 2.5 V                     ;
+;     2.5 V Schmitt Trigger I/O Standard      ; 2.5 V                     ;
+;                                             ;                           ;
+; Auto computed junction temperature          ; 28.4 degrees Celsius      ;
+;     Ambient temperature                     ; 25.0 degrees Celsius      ;
+;     Junction-to-Case thermal resistance     ; 7.40 degrees Celsius/Watt ;
+;     Case-to-Heat Sink thermal resistance    ; 0.10 degrees Celsius/Watt ;
+;     Heat Sink-to-Ambient thermal resistance ; 7.20 degrees Celsius/Watt ;
+;                                             ;                           ;
+; Board model used                            ; None                      ;
++---------------------------------------------+---------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------+
+; Thermal Power Dissipation by Block                                                                                                           ;
++------------+------------+---------------------+-----------------------------+--------------------------------+-------------------------------+
+; Block Name ; Block Type ; Total Thermal Power ; Block Thermal Dynamic Power ; Block Thermal Static Power (1) ; Routing Thermal Dynamic Power ;
++------------+------------+---------------------+-----------------------------+--------------------------------+-------------------------------+
+(1) The "Thermal Power Dissipation by Block" Table has been hidden. To show this table, please select the "Write power dissipation by block to report file" option under "PowerPlay Power Analyzer Settings".
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Thermal Power Dissipation by Block Type                                                                                                                                                                            ;
++---------------------+-----------------------------------+-----------------------------+--------------------------------+-------------------------------+-----------------------------------------------------------+
+; Block Type          ; Total Thermal Power by Block Type ; Block Thermal Dynamic Power ; Block Thermal Static Power (1) ; Routing Thermal Dynamic Power ; Block Average Toggle Rate (millions of transitions / sec) ;
++---------------------+-----------------------------------+-----------------------------+--------------------------------+-------------------------------+-----------------------------------------------------------+
+; M9K                 ; 0.00 mW                           ; 0.00 mW                     ; --                             ; 0.00 mW                       ;    0.000                                                  ;
+; Combinational cell  ; 0.00 mW                           ; 0.00 mW                     ; --                             ; 0.00 mW                       ;    0.000                                                  ;
+; Clock control block ; 0.00 mW                           ; 0.00 mW                     ; --                             ; 0.00 mW                       ;    0.000                                                  ;
+; Register cell       ; 0.00 mW                           ; 0.00 mW                     ; --                             ; 0.00 mW                       ;    0.000                                                  ;
+; I/O                 ; 0.11 mW                           ; 0.00 mW                     ; 0.11 mW                        ; 0.00 mW                       ;    0.000                                                  ;
+; Voltage Regulator   ; 0.00 mW                           ; 0.00 mW                     ; 0.00 mW                        ; --                            ; --                                                        ;
++---------------------+-----------------------------------+-----------------------------+--------------------------------+-------------------------------+-----------------------------------------------------------+
+(1) The "Block Thermal Static Power" for all block types except Pins and the Voltage Regulator, if one exists, is part of the "Core Static Thermal Power Dissipation" value found on the PowerPlay Power Analyzer-->Summary report panel. The "Core Static Thermal Power Dissipation" also contains the thermal static power dissipated by the routing.
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Thermal Power Dissipation by Hierarchy                                                                                                                                                                                                                                                        ;
++----------------------------------------------+--------------------------------------+---------------------------------+-----------------------------------+-----------------------------------+-----------------------------------------------------------------------------------------------+
+; Compilation Hierarchy Node                   ; Total Thermal Power by Hierarchy (1) ; Block Thermal Dynamic Power (1) ; Block Thermal Static Power (1)(2) ; Routing Thermal Dynamic Power (1) ; Full Hierarchy Name                                                                           ;
++----------------------------------------------+--------------------------------------+---------------------------------+-----------------------------------+-----------------------------------+-----------------------------------------------------------------------------------------------+
+; |CPU                                         ; 0.11 mW (0.11 mW)                    ; 0.00 mW (0.00 mW)               ; 0.11 mW (0.11 mW)                 ; 0.00 mW (0.00 mW)                 ; |CPU                                                                                          ;
+;     |hard_block:auto_generated_inst          ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|hard_block:auto_generated_inst                                                           ;
+;     |ins_memory:i1                           ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|ins_memory:i1                                                                            ;
+;     |Controller:i2                           ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|Controller:i2                                                                            ;
+;     |PR1:i3                                  ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|PR1:i3                                                                                   ;
+;         |altshift_taps:pcs_rtl_0             ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|PR1:i3|altshift_taps:pcs_rtl_0                                                           ;
+;             |shift_taps_d2m:auto_generated   ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|PR1:i3|altshift_taps:pcs_rtl_0|shift_taps_d2m:auto_generated                             ;
+;                 |altsyncram_lv21:altsyncram4 ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|PR1:i3|altshift_taps:pcs_rtl_0|shift_taps_d2m:auto_generated|altsyncram_lv21:altsyncram4 ;
+;                 |cntr_s3f:cntr1              ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|PR1:i3|altshift_taps:pcs_rtl_0|shift_taps_d2m:auto_generated|cntr_s3f:cntr1              ;
+;     |PR2:i5                                  ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|PR2:i5                                                                                   ;
+;     |reg_f:i6                                ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6                                                                                 ;
+;         |AND_2:\generate_enf:1:and1          ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|AND_2:\generate_enf:1:and1                                                      ;
+;         |AND_2:\generate_enf:2:and1          ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|AND_2:\generate_enf:2:and1                                                      ;
+;         |AND_2:\generate_enf:3:and1          ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|AND_2:\generate_enf:3:and1                                                      ;
+;         |AND_2:\generate_enf:4:and1          ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|AND_2:\generate_enf:4:and1                                                      ;
+;         |AND_2:\generate_enf:5:and1          ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|AND_2:\generate_enf:5:and1                                                      ;
+;         |AND_2:\generate_enf:6:and1          ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|AND_2:\generate_enf:6:and1                                                      ;
+;         |AND_2:\generate_enf:7:and1          ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|AND_2:\generate_enf:7:and1                                                      ;
+;         |mux8to1:mux1                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|mux8to1:mux1                                                                    ;
+;         |mux8to1:mux2                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|mux8to1:mux2                                                                    ;
+;         |Register16bit:R1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1                                                                ;
+;             |d_ff:F1                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F1                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F1|jk_ff:F1                                               ;
+;             |d_ff:F2                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F2                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F2|jk_ff:F1                                               ;
+;             |d_ff:F3                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F3                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F3|jk_ff:F1                                               ;
+;             |d_ff:F4                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F4                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F4|jk_ff:F1                                               ;
+;             |d_ff:F5                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F5                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F5|jk_ff:F1                                               ;
+;             |d_ff:F6                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F6                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F6|jk_ff:F1                                               ;
+;             |d_ff:F7                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F7                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F7|jk_ff:F1                                               ;
+;             |d_ff:F8                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F8                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F8|jk_ff:F1                                               ;
+;             |d_ff:F9                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F9                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F9|jk_ff:F1                                               ;
+;             |d_ff:F10                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F10                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F10|jk_ff:F1                                              ;
+;             |d_ff:F11                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F11                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F11|jk_ff:F1                                              ;
+;             |d_ff:F12                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F12                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F12|jk_ff:F1                                              ;
+;             |d_ff:F13                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F13                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F13|jk_ff:F1                                              ;
+;             |d_ff:F14                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F14                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F14|jk_ff:F1                                              ;
+;             |d_ff:F15                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F15                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F15|jk_ff:F1                                              ;
+;             |d_ff:F16                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F16                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R1|d_ff:F16|jk_ff:F1                                              ;
+;         |Register16bit:R2                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2                                                                ;
+;             |d_ff:F1                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F1                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F1|jk_ff:F1                                               ;
+;             |d_ff:F2                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F2                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F2|jk_ff:F1                                               ;
+;             |d_ff:F3                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F3                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F3|jk_ff:F1                                               ;
+;             |d_ff:F4                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F4                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F4|jk_ff:F1                                               ;
+;             |d_ff:F5                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F5                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F5|jk_ff:F1                                               ;
+;             |d_ff:F6                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F6                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F6|jk_ff:F1                                               ;
+;             |d_ff:F7                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F7                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F7|jk_ff:F1                                               ;
+;             |d_ff:F8                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F8                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F8|jk_ff:F1                                               ;
+;             |d_ff:F9                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F9                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F9|jk_ff:F1                                               ;
+;             |d_ff:F10                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F10                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F10|jk_ff:F1                                              ;
+;             |d_ff:F11                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F11                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F11|jk_ff:F1                                              ;
+;             |d_ff:F12                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F12                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F12|jk_ff:F1                                              ;
+;             |d_ff:F13                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F13                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F13|jk_ff:F1                                              ;
+;             |d_ff:F14                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F14                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F14|jk_ff:F1                                              ;
+;             |d_ff:F15                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F15                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F15|jk_ff:F1                                              ;
+;             |d_ff:F16                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F16                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R2|d_ff:F16|jk_ff:F1                                              ;
+;         |Register16bit:R3                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3                                                                ;
+;             |d_ff:F1                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F1                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F1|jk_ff:F1                                               ;
+;             |d_ff:F2                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F2                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F2|jk_ff:F1                                               ;
+;             |d_ff:F3                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F3                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F3|jk_ff:F1                                               ;
+;             |d_ff:F4                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F4                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F4|jk_ff:F1                                               ;
+;             |d_ff:F5                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F5                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F5|jk_ff:F1                                               ;
+;             |d_ff:F6                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F6                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F6|jk_ff:F1                                               ;
+;             |d_ff:F7                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F7                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F7|jk_ff:F1                                               ;
+;             |d_ff:F8                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F8                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F8|jk_ff:F1                                               ;
+;             |d_ff:F9                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F9                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F9|jk_ff:F1                                               ;
+;             |d_ff:F10                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F10                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F10|jk_ff:F1                                              ;
+;             |d_ff:F11                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F11                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F11|jk_ff:F1                                              ;
+;             |d_ff:F12                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F12                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F12|jk_ff:F1                                              ;
+;             |d_ff:F13                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F13                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F13|jk_ff:F1                                              ;
+;             |d_ff:F14                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F14                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F14|jk_ff:F1                                              ;
+;             |d_ff:F15                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F15                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F15|jk_ff:F1                                              ;
+;             |d_ff:F16                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F16                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R3|d_ff:F16|jk_ff:F1                                              ;
+;         |Register16bit:R4                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4                                                                ;
+;             |d_ff:F1                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F1                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F1|jk_ff:F1                                               ;
+;             |d_ff:F2                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F2                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F2|jk_ff:F1                                               ;
+;             |d_ff:F3                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F3                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F3|jk_ff:F1                                               ;
+;             |d_ff:F4                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F4                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F4|jk_ff:F1                                               ;
+;             |d_ff:F5                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F5                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F5|jk_ff:F1                                               ;
+;             |d_ff:F6                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F6                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F6|jk_ff:F1                                               ;
+;             |d_ff:F7                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F7                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F7|jk_ff:F1                                               ;
+;             |d_ff:F8                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F8                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F8|jk_ff:F1                                               ;
+;             |d_ff:F9                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F9                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F9|jk_ff:F1                                               ;
+;             |d_ff:F10                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F10                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F10|jk_ff:F1                                              ;
+;             |d_ff:F11                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F11                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F11|jk_ff:F1                                              ;
+;             |d_ff:F12                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F12                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F12|jk_ff:F1                                              ;
+;             |d_ff:F13                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F13                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F13|jk_ff:F1                                              ;
+;             |d_ff:F14                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F14                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F14|jk_ff:F1                                              ;
+;             |d_ff:F15                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F15                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F15|jk_ff:F1                                              ;
+;             |d_ff:F16                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F16                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R4|d_ff:F16|jk_ff:F1                                              ;
+;         |Register16bit:R5                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5                                                                ;
+;             |d_ff:F1                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F1                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F1|jk_ff:F1                                               ;
+;             |d_ff:F2                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F2                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F2|jk_ff:F1                                               ;
+;             |d_ff:F3                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F3                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F3|jk_ff:F1                                               ;
+;             |d_ff:F4                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F4                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F4|jk_ff:F1                                               ;
+;             |d_ff:F5                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F5                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F5|jk_ff:F1                                               ;
+;             |d_ff:F6                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F6                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F6|jk_ff:F1                                               ;
+;             |d_ff:F7                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F7                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F7|jk_ff:F1                                               ;
+;             |d_ff:F8                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F8                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F8|jk_ff:F1                                               ;
+;             |d_ff:F9                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F9                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F9|jk_ff:F1                                               ;
+;             |d_ff:F10                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F10                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F10|jk_ff:F1                                              ;
+;             |d_ff:F11                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F11                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F11|jk_ff:F1                                              ;
+;             |d_ff:F12                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F12                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F12|jk_ff:F1                                              ;
+;             |d_ff:F13                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F13                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F13|jk_ff:F1                                              ;
+;             |d_ff:F14                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F14                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F14|jk_ff:F1                                              ;
+;             |d_ff:F15                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F15                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F15|jk_ff:F1                                              ;
+;             |d_ff:F16                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F16                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R5|d_ff:F16|jk_ff:F1                                              ;
+;         |Register16bit:R6                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6                                                                ;
+;             |d_ff:F1                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F1                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F1|jk_ff:F1                                               ;
+;             |d_ff:F2                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F2                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F2|jk_ff:F1                                               ;
+;             |d_ff:F3                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F3                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F3|jk_ff:F1                                               ;
+;             |d_ff:F4                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F4                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F4|jk_ff:F1                                               ;
+;             |d_ff:F5                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F5                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F5|jk_ff:F1                                               ;
+;             |d_ff:F6                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F6                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F6|jk_ff:F1                                               ;
+;             |d_ff:F7                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F7                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F7|jk_ff:F1                                               ;
+;             |d_ff:F8                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F8                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F8|jk_ff:F1                                               ;
+;             |d_ff:F9                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F9                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F9|jk_ff:F1                                               ;
+;             |d_ff:F10                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F10                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F10|jk_ff:F1                                              ;
+;             |d_ff:F11                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F11                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F11|jk_ff:F1                                              ;
+;             |d_ff:F12                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F12                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F12|jk_ff:F1                                              ;
+;             |d_ff:F13                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F13                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F13|jk_ff:F1                                              ;
+;             |d_ff:F14                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F14                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F14|jk_ff:F1                                              ;
+;             |d_ff:F15                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F15                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F15|jk_ff:F1                                              ;
+;             |d_ff:F16                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F16                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R6|d_ff:F16|jk_ff:F1                                              ;
+;         |Register16bit:R7                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7                                                                ;
+;             |d_ff:F1                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F1                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F1|jk_ff:F1                                               ;
+;             |d_ff:F2                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F2                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F2|jk_ff:F1                                               ;
+;             |d_ff:F3                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F3                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F3|jk_ff:F1                                               ;
+;             |d_ff:F4                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F4                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F4|jk_ff:F1                                               ;
+;             |d_ff:F5                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F5                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F5|jk_ff:F1                                               ;
+;             |d_ff:F6                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F6                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F6|jk_ff:F1                                               ;
+;             |d_ff:F7                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F7                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F7|jk_ff:F1                                               ;
+;             |d_ff:F8                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F8                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F8|jk_ff:F1                                               ;
+;             |d_ff:F9                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F9                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F9|jk_ff:F1                                               ;
+;             |d_ff:F10                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F10                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F10|jk_ff:F1                                              ;
+;             |d_ff:F11                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F11                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F11|jk_ff:F1                                              ;
+;             |d_ff:F12                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F12                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F12|jk_ff:F1                                              ;
+;             |d_ff:F13                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F13                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F13|jk_ff:F1                                              ;
+;             |d_ff:F14                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F14                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F14|jk_ff:F1                                              ;
+;             |d_ff:F15                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F15                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F15|jk_ff:F1                                              ;
+;             |d_ff:F16                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F16                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R7|d_ff:F16|jk_ff:F1                                              ;
+;         |Register16bit:R8                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8                                                                ;
+;             |d_ff:F1                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F1                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F1|jk_ff:F1                                               ;
+;             |d_ff:F2                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F2                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F2|jk_ff:F1                                               ;
+;             |d_ff:F3                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F3                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F3|jk_ff:F1                                               ;
+;             |d_ff:F4                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F4                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F4|jk_ff:F1                                               ;
+;             |d_ff:F5                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F5                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F5|jk_ff:F1                                               ;
+;             |d_ff:F6                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F6                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F6|jk_ff:F1                                               ;
+;             |d_ff:F7                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F7                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F7|jk_ff:F1                                               ;
+;             |d_ff:F8                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F8                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F8|jk_ff:F1                                               ;
+;             |d_ff:F9                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F9                                                        ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F9|jk_ff:F1                                               ;
+;             |d_ff:F10                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F10                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F10|jk_ff:F1                                              ;
+;             |d_ff:F11                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F11                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F11|jk_ff:F1                                              ;
+;             |d_ff:F12                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F12                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F12|jk_ff:F1                                              ;
+;             |d_ff:F13                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F13                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F13|jk_ff:F1                                              ;
+;             |d_ff:F14                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F14                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F14|jk_ff:F1                                              ;
+;             |d_ff:F15                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F15                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F15|jk_ff:F1                                              ;
+;             |d_ff:F16                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F16                                                       ;
+;                 |jk_ff:F1                    ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|reg_f:i6|Register16bit:R8|d_ff:F16|jk_ff:F1                                              ;
+;     |PR3:i7                                  ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|PR3:i7                                                                                   ;
+;     |hazard1:i8                              ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|hazard1:i8                                                                               ;
+;     |hazard2:i9                              ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|hazard2:i9                                                                               ;
+;     |mux_4x1_16_bit:i12                      ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|mux_4x1_16_bit:i12                                                                       ;
+;     |mux_4x1_16_bit:i13                      ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|mux_4x1_16_bit:i13                                                                       ;
+;     |Alu_Multi:i14                           ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|Alu_Multi:i14                                                                            ;
+;     |PR4:i15                                 ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|PR4:i15                                                                                  ;
+;     |data_memory:i16                         ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|data_memory:i16                                                                          ;
+;     |mux_2x1_16_bit:i17                      ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|mux_2x1_16_bit:i17                                                                       ;
+;     |PR5:i18                                 ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|PR5:i18                                                                                  ;
+;     |C:i19                                   ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|C:i19                                                                                    ;
+;     |Z:i20                                   ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|Z:i20                                                                                    ;
+;     |mux_4x1_3_bit:i21                       ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|mux_4x1_3_bit:i21                                                                        ;
+;     |mux_4x1_1_bit:i22                       ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|mux_4x1_1_bit:i22                                                                        ;
+;     |comparator:i23                          ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|comparator:i23                                                                           ;
+;     |comparator_4:i30                        ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|comparator_4:i30                                                                         ;
+;     |Adder:i32                               ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|Adder:i32                                                                                ;
+;     |mux_4x1_16_bit:i33                      ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|mux_4x1_16_bit:i33                                                                       ;
+;     |hazard3_lw:i95                          ; 0.00 mW (0.00 mW)                    ; 0.00 mW (0.00 mW)               ; --                                ; 0.00 mW (0.00 mW)                 ; |CPU|hazard3_lw:i95                                                                           ;
++----------------------------------------------+--------------------------------------+---------------------------------+-----------------------------------+-----------------------------------+-----------------------------------------------------------------------------------------------+
+(1) Value in parentheses is the power consumed at that level of hierarchy. Value not in parentheses is the power consumed at that level of hierarchy plus the power consumed by all levels of hierarchy below it.
+
+(2) The "Block Thermal Static Power" for all levels of hierarchy except the top-level hierarchy is part of the "Core Static Thermal Power Dissipation" value found on the PowerPlay Power Analyzer-->Summary report panel. The "Core Static Thermal Power Dissipation" also contains the thermal static power dissipated by the routing.
+
+
++--------------------------------------------------------------------+
+; Core Dynamic Thermal Power Dissipation by Clock Domain             ;
++-----------------+-----------------------+--------------------------+
+; Clock Domain    ; Clock Frequency (MHz) ; Total Core Dynamic Power ;
++-----------------+-----------------------+--------------------------+
+; No clock domain ; 0.00                  ; 0.00                     ;
++-----------------+-----------------------+--------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------+
+; Current Drawn from Voltage Supplies Summary                                                                                        ;
++----------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+; Voltage Supply ; Total Current Drawn (1) ; Dynamic Current Drawn (1) ; Static Current Drawn (1) ; Minimum Power Supply Current (2) ;
++----------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+; VCCIO          ; 2.77 mA                 ; 0.00 mA                   ; 2.77 mA                  ; 2.77 mA                          ;
+; VCCA           ; 0.00 mA                 ; 0.00 mA                   ; 0.00 mA                  ; 0.00 mA                          ;
+; VCC_ONE        ; 74.33 mA                ; 0.00 mA                   ; 74.33 mA                 ; 74.33 mA                         ;
++----------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+(1) Currents reported in columns "Total Current Drawn", "Dynamic Current Drawn", and "Static Current Drawn" are sufficient for user operation of the device.  
+(2) Currents reported in column "Minimum Power Supply Current" are sufficient for power-up, configuration, and user operation of the device.
+
+
++-----------------------------------------------------------------------------------------------+
+; VCCIO Supply Current Drawn by I/O Bank                                                        ;
++----------+---------------+---------------------+-----------------------+----------------------+
+; I/O Bank ; VCCIO Voltage ; Total Current Drawn ; Dynamic Current Drawn ; Static Current Drawn ;
++----------+---------------+---------------------+-----------------------+----------------------+
+; 1A       ; 2.5V          ; 0.30 mA             ; 0.00 mA               ; 0.30 mA              ;
+; 1B       ; 2.5V          ; 0.31 mA             ; 0.00 mA               ; 0.31 mA              ;
+; 2        ; 2.5V          ; 0.30 mA             ; 0.00 mA               ; 0.30 mA              ;
+; 3        ; 2.5V          ; 0.30 mA             ; 0.00 mA               ; 0.30 mA              ;
+; 4        ; 2.5V          ; 0.30 mA             ; 0.00 mA               ; 0.30 mA              ;
+; 5        ; 2.5V          ; 0.31 mA             ; 0.00 mA               ; 0.31 mA              ;
+; 6        ; 2.5V          ; 0.34 mA             ; 0.00 mA               ; 0.34 mA              ;
+; 7        ; 2.5V          ; 0.30 mA             ; 0.00 mA               ; 0.30 mA              ;
+; 8        ; 2.5V          ; 0.31 mA             ; 0.00 mA               ; 0.31 mA              ;
++----------+---------------+---------------------+-----------------------+----------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------+
+; VCCIO Supply Current Drawn by Voltage                                                                                             ;
++---------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+; VCCIO Voltage ; Total Current Drawn (1) ; Dynamic Current Drawn (1) ; Static Current Drawn (1) ; Minimum Power Supply Current (2) ;
++---------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+; 2.5V          ; 2.77 mA                 ; 0.00 mA                   ; 2.77 mA                  ; 2.77 mA                          ;
++---------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+(1) Currents reported in columns "Total Current Drawn", "Dynamic Current Drawn", and "Static Current Drawn" are sufficient for user operation of the device.  
+(2) Currents reported in column "Minimum Power Supply Current" are sufficient for power-up, configuration, and user operation of the device.
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------+
+; Confidence Metric Details                                                                                                                         ;
++----------------------------------------------------------------------------------------+--------------+------------+--------------+---------------+
+; Data Source                                                                            ; Total        ; Pin        ; Registered   ; Combinational ;
++----------------------------------------------------------------------------------------+--------------+------------+--------------+---------------+
+; Simulation (from file)                                                                 ;              ;            ;              ;               ;
+;     -- Number of signals with Toggle Rate from Simulation                              ; 0 (0.0%)     ; 0 (0.0%)   ; 0 (0.0%)     ; 0 (0.0%)      ;
+;     -- Number of signals with Static Probability from Simulation                       ; 0 (0.0%)     ; 0 (0.0%)   ; 0 (0.0%)     ; 0 (0.0%)      ;
+;                                                                                        ;              ;            ;              ;               ;
+; Node, entity or clock assignment                                                       ;              ;            ;              ;               ;
+;     -- Number of signals with Toggle Rate from Node, entity or clock assignment        ; 0 (0.0%)     ; 0 (0.0%)   ; 0 (0.0%)     ; 0 (0.0%)      ;
+;     -- Number of signals with Static Probability from Node, entity or clock assignment ; 6 (0.4%)     ; 0 (0.0%)   ; 0 (0.0%)     ; 6 (0.5%)      ;
+;                                                                                        ;              ;            ;              ;               ;
+; Vectorless estimation                                                                  ;              ;            ;              ;               ;
+;     -- Number of signals with Toggle Rate from Vectorless estimation                   ; 1413 (99.4%) ; 17 (65.4%) ; 305 (100.0%) ; 1091 (100.0%) ;
+;     -- Number of signals with Zero toggle rate, from Vectorless estimation             ; 6 (0.4%)     ; 1 (3.8%)   ; 0 (0.0%)     ; 5 (0.5%)      ;
+;     -- Number of signals with Static Probability from Vectorless estimation            ; 1407 (98.9%) ; 17 (65.4%) ; 305 (100.0%) ; 1085 (99.5%)  ;
+;                                                                                        ;              ;            ;              ;               ;
+; Default assignment                                                                     ;              ;            ;              ;               ;
+;     -- Number of signals with Toggle Rate from Default assignment                      ; 0 (0.0%)     ; 0 (0.0%)   ; 0 (0.0%)     ; 0 (0.0%)      ;
+;     -- Number of signals with Static Probability from Default assignment               ; 9 (0.6%)     ; 9 (34.6%)  ; 0 (0.0%)     ; 0 (0.0%)      ;
+;                                                                                        ;              ;            ;              ;               ;
+; Assumed 0                                                                              ;              ;            ;              ;               ;
+;     -- Number of signals with Toggle Rate assumed 0                                    ; 9 (0.6%)     ; 9 (34.6%)  ; 0 (0.0%)     ; 0 (0.0%)      ;
++----------------------------------------------------------------------------------------+--------------+------------+--------------+---------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Activities                                                                                                                           ;
++--------+------+---------------------------------------------+-------------------------+--------------------+--------------------------------+
+; Signal ; Type ; Toggle Rate (millions of transitions / sec) ; Toggle Rate Data Source ; Static Probability ; Static Probability Data Source ;
++--------+------+---------------------------------------------+-------------------------+--------------------+--------------------------------+
+(1) The "Signal Activity" Table has been hidden. To show this table, please select the "Write signal activities to report file" option under "PowerPlay Power Analyzer Settings".
+
+
++-------------------------+
+; Power Analyzer Messages ;
++-------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Power Analyzer
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Processing started: Sat May 11 19:19:12 2024
+Info: Command: quartus_pow --read_settings_files=off --write_settings_files=off CPU -c CPU
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Warning (335093): The Timing Analyzer is analyzing 95 combinational loops as latches. For more details, run the Check Timing command in the Timing Analyzer or view the "User-Specified and Inferred Latches" table in the Analysis & Synthesis report.
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'CPU.sdc'. A Synopsys Design Constraints File is required by the Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Warning (332060): Node: Clk was determined to be a clock but was found without an associated clock assignment.
+    Info (13166): Register reg_f:i6|Register16bit:R1|d_ff:F5|jk_ff:F1|B is being clocked by Clk
+Warning (332060): Node: PR2:i5|instr_11_9_s[0] was determined to be a clock but was found without an associated clock assignment.
+    Info (13166): Latch reg_f:i6|mux8to1:mux1|Y[10] is being clocked by PR2:i5|instr_11_9_s[0]
+Warning (332060): Node: reg_f:i6|Register16bit:R1|d_ff:F10|jk_ff:F1|B was determined to be a clock but was found without an associated clock assignment.
+    Info (13166): Latch ins_memory:i1|mem_out[8]~33 is being clocked by reg_f:i6|Register16bit:R1|d_ff:F10|jk_ff:F1|B
+Warning (332060): Node: PR2:i5|instr_8_0_s[6] was determined to be a clock but was found without an associated clock assignment.
+    Info (13166): Latch reg_f:i6|mux8to1:mux2|Y[3] is being clocked by PR2:i5|instr_8_0_s[6]
+Warning (332060): Node: PR3:i7|opcode_s[0] was determined to be a clock but was found without an associated clock assignment.
+    Info (13166): Latch Alu_Multi:i14|func_op[1] is being clocked by PR3:i7|opcode_s[0]
+Warning (332060): Node: PR4:i15|ALU_output_s[10] was determined to be a clock but was found without an associated clock assignment.
+    Info (13166): Latch data_memory:i16|mem_out[5]~21 is being clocked by PR4:i15|ALU_output_s[10]
+Warning (332068): No clocks defined in design.
+Info (223000): Starting Vectorless Power Activity Estimation
+Warning (222013): Relative toggle rates could not be calculated because no clock domain could be identified for some nodes
+Info (223001): Completed Vectorless Power Activity Estimation
+Info (218000): Using Advanced I/O Power to simulate I/O buffers with the specified board trace model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (215049): Average toggle rate for this design is 0.000 millions of transitions / sec
+Info (215031): Total thermal power estimate for the design is 229.87 mW
+Info: Quartus Prime Power Analyzer was successful. 0 errors, 11 warnings
+    Info: Peak virtual memory: 4848 megabytes
+    Info: Processing ended: Sat May 11 19:19:15 2024
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:05
+
+

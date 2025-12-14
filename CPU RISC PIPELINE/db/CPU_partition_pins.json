@@ -1,0 +1,81 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "aluout[0]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[1]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[2]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[3]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[4]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[5]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[6]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[7]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[8]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[9]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[10]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[11]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[12]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[13]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[14]",
+					"strict" : false
+				},
+				{
+					"name" : "aluout[15]",
+					"strict" : false
+				},
+				{
+					"name" : "Clk",
+					"strict" : false
+				},
+				{
+					"name" : "Reset",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
